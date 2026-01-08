@@ -1,0 +1,163 @@
+.final-review-container {
+    padding: 0 40px 24px 40px;
+    box-sizing: border-box;
+}
+
+.final-review-header {
+    margin-bottom: 20px;
+}
+
+.final-review-header h2 {
+    color: #1f2937;
+    margin: 0;
+}
+
+.final-review-body {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 20px;
+}
+
+.final-left {
+    width: 30%;
+}
+
+.final-left h4 {
+    margin-bottom: 12px;
+}
+
+.doc-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 14px;
+    background: #ffffff;
+}
+
+.doc-card.active {
+    border-color: #2563eb;
+    background: rgba(239, 246, 255, 0.5);
+}
+
+.doc-card strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.doc-card p {
+    margin: 4px 0;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.doc-card .success {
+    color: #16a34a;
+    font-size: 14px;
+}
+
+.final-right {
+    width: 70%;
+}
+
+.tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+    background: rgba(255, 255, 255, 0.5);
+    padding: 8px;
+    border-radius: 12px;
+}
+
+.tab {
+    padding: 10px 24px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    color: #6b7280;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.tab:hover {
+    background: rgba(37, 99, 235, 0.1);
+    color: #2563eb;
+}
+
+.tab.active {
+    background: #2563eb;
+    color: #ffffff;
+    box-shadow: 0 2px 4px rgba(37, 99, 235, 0.3);
+}
+
+.final-content {
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 20px;
+    background: #ffffff;
+    min-height: 400px;
+    max-height: 65vh;
+    overflow-y: auto;
+}
+
+.final-content h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    color: #1f2937;
+}
+
+.final-content h4 {
+    margin-top: 20px;
+    margin-bottom: 12px;
+    color: #1f2937;
+}
+
+.final-content .muted {
+    color: #6b7280;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.final-content ul {
+    line-height: 1.6;
+}
+
+.final-content p {
+    margin: 8px 0;
+}
+
+.final-review-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.btn {
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.btn.primary {
+    background: #2563eb;
+    color: white;
+}
+
+.btn.primary:hover {
+    background: #1d4ed8;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.3);
+}
+
+.btn.secondary {
+    background: #e5e7eb;
+    color: #1f2937;
+}
+
+.btn.secondary:hover {
+    background: #d1d5db;
+}

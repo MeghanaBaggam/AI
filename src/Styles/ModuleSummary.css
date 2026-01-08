@@ -1,0 +1,169 @@
+.page-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #bccee8 0%, #eef2f7 100%);
+    box-sizing: border-box;
+    padding-top: 30px;
+}
+
+.module1-container {
+    padding: 0 40px 24px 40px;
+    box-sizing: border-box;
+}
+
+.module1-header {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.module1-header h2 {
+    margin-bottom: 6px;
+    margin-top: 0;
+    color: #1f2937;
+}
+
+.meta {
+    color: #6b7280;
+    font-size: 13px;
+    margin: 8px 0 0 0;
+}
+
+.badges {
+    margin: 8px 0;
+}
+
+.badge {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    margin-right: 8px;
+    display: inline-block;
+}
+
+.badge.warning {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.badge.success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.module1-body {
+    display: flex;
+    margin-top: 20px;
+    gap: 24px;
+}
+
+.module1-left {
+    width: 30%;
+}
+
+.module1-left h4 {
+    margin-bottom: 12px;
+}
+
+.selected-doc {
+    border: 1px solid #2563eb;
+    border-radius: 8px;
+    padding: 14px;
+    background: rgba(239, 246, 255, 0.85);
+    backdrop-filter: blur(2px);
+}
+
+.selected-doc strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.selected-doc p {
+    margin: 4px 0;
+    font-size: 14px;
+}
+
+.check {
+    display: block;
+    color: #16a34a;
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+.link-btn {
+    background: none;
+    border: none;
+    color: #2563eb;
+    cursor: pointer;
+    padding: 4px 0;
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+.link-btn:hover {
+    color: #1d4ed8;
+}
+
+.module1-right {
+    width: 70%;
+}
+
+.module1-right h3 {
+    margin-bottom: 12px;
+}
+
+.summary-box {
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 16px;
+    min-height: 400px;
+    max-height: 65vh;
+    overflow-y: auto;
+    background: #ffffff;
+}
+
+.summary-box ul {
+    line-height: 1.6;
+}
+
+.summary-box h4 {
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.module1-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn.primary {
+    background: #2563eb;
+    color: white;
+}
+
+.btn.primary:hover {
+    background: #1d4ed8;
+}
+
+.btn.secondary {
+    background: #e5e7eb;
+    color: #1f2937;
+}
+
+.btn.secondary:hover {
+    background: #d1d5db;
+}

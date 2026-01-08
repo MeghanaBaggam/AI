@@ -1,0 +1,139 @@
+
+.attachment-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.attachment-modal {
+    width: 85%;
+    height: 80%;
+    background: #fff;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.attachment-header {
+    padding: 16px 20px;
+    border-bottom: 1px solid #e5e7eb;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.attachment-header h3 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.attachment-header p {
+    margin: 4px 0 0;
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.status {
+    color: #d97706;
+    font-weight: 500;
+}
+
+.close-btn {
+    border: none;
+    background: none;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+
+.attachment-body {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+
+
+.attachment-left {
+    width: 30%;
+    border-right: 1px solid #e5e7eb;
+    padding: 16px;
+    overflow-y: auto;
+}
+
+.attachment-left h4 {
+    margin-bottom: 12px;
+}
+
+.doc-item {
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 6px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.doc-item:hover {
+    background: #f3f4f6;
+}
+
+.doc-item.active {
+    background: #e0e7ff;
+    font-weight: 500;
+}
+
+.doc-status {
+    color: #16a34a;
+    font-size: 12px;
+}
+
+.attachment-right {
+    width: 70%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.preview-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.data-loaded {
+    font-size: 12px;
+    color: #16a34a;
+}
+
+.preview-box {
+    flex: 1;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f9fafb;
+    color: #6b7280;
+}
+
+.attachment-footer {
+    padding: 12px 20px;
+    border-top: 1px solid #e5e7eb;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.download-btn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
